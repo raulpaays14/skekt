@@ -3,7 +3,7 @@
   --green: #164e2d;
   --green-dark: #294b3e;
   --red: #b83c23;
-  --red-hero: rgba(179, 53, 32, 0.8);
+  --hero-bg: #9cb3d7;
   --mint: #b4e8ac;
   --blue-chip: #cde8f4;
   --sage-chip: #e4ebdd;
@@ -128,7 +128,7 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
   gap: 14px;
   padding: 18px 22px;
   border-radius: 20px;
-  background: var(--red-hero);
+  background: var(--hero-bg);
   backdrop-filter: blur(2px);
   -webkit-backdrop-filter: blur(2px);
   overflow: hidden;
